@@ -118,7 +118,7 @@ class ProgramState:
         self.__pending_result = None
         return value
 
-    def enque_selection(self) -> bool:
+    def enqueue_selection(self) -> bool:
         selection = self.get_selection()
         if len(selection) == 0:
             return False

@@ -119,7 +119,7 @@ class Runner(Runnable):
         if self.__flush_pending_result(program_state):
             return True
 
-        return program_state.enque_selection()
+        return program_state.enqueue_selection()
 
     def run(self, program_state: ProgramState) -> str:
         while self.step(program_state):
