@@ -99,9 +99,6 @@ class ProgramState:
     def set_var(self, key: str, value: int) -> None:
         self.__vars[ord(key) - 0x61] = value
 
-    def has_pending_result(self) -> bool:
-        return self.__pending_result is not None
-
     def consume_argument(self) -> int:
         if self.__pending_result is None:
             return -1
