@@ -114,7 +114,7 @@ def __select_all(runner: Runnable, program_state: ProgramState) -> None:
     program_state.select(0, len(program_state.code))
 
 
-def __select_first_occurence(runner: Runnable, program_state: ProgramState) -> None:
+def __select_first_occurrence(runner: Runnable, program_state: ProgramState) -> None:
     normal_start_pos, normal_end_pos, is_inverted = program_state.get_normal_selector()
 
     if is_inverted:
@@ -215,7 +215,7 @@ PUNCTUATION_COMMANDS: dict[str, Command] = {
     "]": ArgCommand(__set_end_pos),
     "_": ArgCommand(__select_line),
     "~": NoArgCommand(__select_all),
-    "@": NoArgCommand(__select_first_occurence),
+    "@": NoArgCommand(__select_first_occurrence),
     "\\": NoArgCommand(__swap_start_end_pos),
     "(": NoArgCommand(__get_start_pos),
     ")": NoArgCommand(__get_end_pos),
