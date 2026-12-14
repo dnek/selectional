@@ -18,7 +18,9 @@ class Args:
 
 def get_input_str(args: Args) -> str:
     if args.input is not None:
-        return Path(args.input).open(encoding="utf-8").read()
+        with Path(args.input).open(encoding="utf-8", newline="") as f:
+            input_text = f.read()
+        return input_text
 
     if args.echo is not None:
         return args.echo
@@ -42,7 +44,8 @@ def main() -> None:
 
     Runner.is_debug_mode = bool(args.debug)
 
-    code = Path(args.source).open(encoding="utf-8").read()
+    with Path(args.source).open(encoding="utf-8", newline="") as f:
+        code = f.read()
     input_text = get_input_str(args)
 
     runner = Runner(input_text)
