@@ -16,7 +16,7 @@ def uncntrl_char(c: str) -> str:
             case _:
                 return f"\x1b[2m{chr(code_point + 0x2400)}\x1b[22m"
     elif code_point == 0x7F:
-        return "\x1b[2m␀\x1b[22m"
+        return "\x1b[2m␡\x1b[22m"
     return c
 
 
