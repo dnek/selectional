@@ -1,0 +1,32 @@
+[project]
+name = "selectional"
+version = "1.0.0"
+description = "A selection-driven esolang."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+keywords = ["interpreter", "esolang", "esoteric"]
+authors = [{ name = "DNEK", email = "dnek.app@gmail.com" }]
+classifiers = [
+	"Development Status :: 5 - Production/Stable",
+	"Environment :: Console",
+	"Intended Audience :: Developers",
+	"Intended Audience :: End Users/Desktop",
+	"Natural Language :: English",
+	"Natural Language :: Japanese",
+	"Operating System :: OS Independent",
+	"Programming Language :: Python :: 3",
+	"Topic :: Software Development :: Interpreters",
+]
+requires-python = ">=3.12.3"
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/dnek/selectional"
+
+[project.scripts]
+selectional = "selectional.cli:main"
+
+[build-system]
+requires = ["uv_build>=0.13.10,<0.14.0"]
+build-backend = "uv_build"
