@@ -1,5 +1,7 @@
 # Selectional
 
+<img src="https://raw.githubusercontent.com/dnek/selectional/main/assets/selectional_256.png" height="64px" alt="Selectional logo">
+
 A selection-driven [esolang](https://en.wikipedia.org/wiki/Esoteric_programming_language).
 
 [日本語](https://github.com/dnek/selectional/blob/main/README_ja.md)
