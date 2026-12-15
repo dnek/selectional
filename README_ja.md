@@ -1,4 +1,4 @@
-# Selectional
+# Selectional [![PyPI](https://img.shields.io/pypi/v/selectional)](https://pypi.org/project/selectional/)
 
 <img src="https://raw.githubusercontent.com/dnek/selectional/main/assets/selectional_256.png" height="64px" alt="Selectional logo">
 
