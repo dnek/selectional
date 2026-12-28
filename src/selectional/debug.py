@@ -24,5 +24,5 @@ def uncntrl(s: str) -> str:
     return "".join(map(uncntrl_char, s))
 
 
-def log_debug(msg: str) -> None:
-    stderr.write(f"{msg}\n")
+def log_debug(msg: str, end: str = "\n") -> None:
+    stderr.write(f"{msg}{end}")

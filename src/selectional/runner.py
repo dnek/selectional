@@ -7,6 +7,8 @@ from selectional.runnable import Runnable
 
 class Runner(Runnable):
     is_debug_mode: bool = False
+    step_count: int = 0
+    rest_skip_count: int = 0
 
     def __show_debug_view(
         self, command_char: str | None, program_state: ProgramState
@@ -19,6 +21,8 @@ class Runner(Runnable):
 
         debug_info = program_state.get_debug_info()
         command_queue = f"\x1b[1;7m{uncntrl(command_char)}\x1b[m{uncntrl(debug_info['command_queue'])}"
+
+        log_line("step count", f"{Runner.step_count}")
 
         log_line("command queue", command_queue)
 
@@ -70,7 +74,9 @@ class Runner(Runnable):
 """,
         )
 
-        input()
+        log_debug("\x1b[1;35menter the skip count (default: 0) >>> \x1b[m", "")
+
+        Runner.rest_skip_count = int("0" + input())
 
     def __init__(self, input_text: str) -> None:
         self.global_state = GlobalState(input_text)
@@ -99,10 +105,15 @@ class Runner(Runnable):
             program_state.set_result(result)
 
     def step(self, program_state: ProgramState) -> bool:
+        Runner.step_count += 1
+
         command_char = program_state.take_command()
 
         if Runner.is_debug_mode:
-            self.__show_debug_view(command_char, program_state)
+            if Runner.rest_skip_count > 0:
+                Runner.rest_skip_count -= 1
+            else:
+                self.__show_debug_view(command_char, program_state)
 
         if command_char is not None:
             self.__execute_command(command_char, program_state)
