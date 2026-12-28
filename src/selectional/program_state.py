@@ -133,4 +133,7 @@ class ProgramState:
         return {
             "command_queue": "".join(self.__command_queue),
             "pending_result": str(self.__pending_result),
+            "variables": ", ".join(
+                [f"{chr(id + 0x61)}:{value}" for id, value in enumerate(self.__vars)]
+            ),
         }

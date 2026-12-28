@@ -66,6 +66,8 @@ class Runner(Runnable):
 {color_code}{meta_color("EOF\n---")}""",
         )
 
+        log_line("variables", debug_info["variables"])
+
         log_line(
             "clipboard",
             f"""
