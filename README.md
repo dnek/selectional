@@ -248,6 +248,11 @@ uv tool uninstall selectional
 - [quine.selectional](https://github.com/dnek/selectional/blob/main/examples/quine.selectional) is a zero-byte program. The selection is empty from the start, so it returns the empty string, identical to its source code, and terminates immediately.
 - [operations.selectional](https://github.com/dnek/selectional/blob/main/examples/operations.selectional) writes the results of binary operations into the code. It intentionally leaves parts of the source code in the output.
 - [fizzbuzz.selectional](https://github.com/dnek/selectional/blob/main/examples/fizzbuzz.selectional) outputs FizzBuzz from `1` through the positive integer given as input. Without input, it never terminates.
+- [bf.selectional](https://github.com/dnek/selectional/blob/main/examples/bf.selectional) executes a [Brainf*ck](https://en.wikipedia.org/wiki/Brainfuck) program. You can read an explanation of its specific behavior by executing the following.
+
+  ```sh
+  selectional examples/bf.selectional -i examples/bf_cat.txt
+  ```
 
 ### Why `az.selectional` ends with `0]`
 

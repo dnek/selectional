@@ -1,0 +1,22 @@
+,+[-.,+]
+[Overview]
+`bf.selectional` executes a Brainf*ck program.
+
+[Input for `bf.selectional`]
+The first line should be Brainf*ck code consisting of eight commands, followed by a newline.
+The strings from the second line onwards are input to the Brainf*ck program.
+
+[Implementation behavior]
+The value of each cell is an 8-bit unsigned integer that wraps around.
+Cell addresses begin at 0 and extend infinitely in the positive direction.
+EOF is received as -1 (255).
+
+[Examples of input]
+`bf_cat.txt` is an example of input for `bf.selectional`.
+The first line is Brainf*ck code that outputs its input as-is.
+The text from the second line onwards is the very text you are reading right now.
+
+`bf_simple_addition.txt` is another example.
+It outputs the sum of the inputs `4` and `2`.
+
+meow
