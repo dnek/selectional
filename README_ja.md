@@ -226,7 +226,7 @@ selectional examples/cat.selectional -e "meow🐱"
 selectional examples/fizzbuzz.selectional -e 100
 ```
 
-`-d` を指定すると、実行状態が標準エラー出力に表示される。Enterキーを押すたびに1ステップ進む。
+`-d` を指定すると、実行状態が標準エラー出力に表示される。Enterキーを押すたびに1ステップ進む。回数を指定してステップをスキップすることもできる。
 
 ```sh
 selectional examples/hello.selectional -d
@@ -248,6 +248,11 @@ uv tool uninstall selectional
 - [quine.selectional](https://github.com/dnek/selectional/blob/main/examples/quine.selectional) は0バイトのプログラムである。初めから選択部分が空なので、ソースコードと同じ空文字列を返して終了する。
 - [operations.selectional](https://github.com/dnek/selectional/blob/main/examples/operations.selectional) は二項演算の結果をコードに書き込む。出力にソースコードの一部が残るのは意図した挙動である。
 - [fizzbuzz.selectional](https://github.com/dnek/selectional/blob/main/examples/fizzbuzz.selectional) は `1` から入力された正整数までのFizzBuzzを出力する。入力を省略すると終了しない。
+- [bf.selectional](https://github.com/dnek/selectional/blob/main/examples/bf.selectional) は[Brainf*ck](https://ja.wikipedia.org/wiki/Brainfuck)のプログラムを実行する。以下を実行することでその具体的な挙動に関する説明を読むことができる。
+
+  ```sh
+  selectional examples/bf.selectional -i examples/bf_cat.txt
+  ```
 
 ### `az.selectional` の末尾が `0]` である理由
 
@@ -278,8 +283,9 @@ uv tool uninstall selectional
 
 ## 受賞歴
 
-[2026年 難読プログラミング言語デザインコンテスト](https://yhara.github.io/nandoku/index_ja.html)
+- [2026年 難読プログラミング言語デザインコンテスト](https://yhara.github.io/nandoku/index_ja.html)
 [5位入賞](https://github.com/yhara/nandoku#top-5) ("Most volatile")
+  - [ブログ記事](https://blog.dnek.net/entry/2026/12/24/192633)
 
 ## 作者
 
