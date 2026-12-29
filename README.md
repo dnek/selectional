@@ -4,7 +4,7 @@
 
 A selection-driven [esolang](https://en.wikipedia.org/wiki/Esoteric_programming_language).
 
-[日本語](https://github.com/dnek/selectional/blob/main/README_ja.md)
+[日本語 (Japanese)](https://github.com/dnek/selectional/blob/main/README_ja.md)
 
 ## Overview
 
@@ -226,7 +226,7 @@ selectional examples/cat.selectional -e "meow🐱"
 selectional examples/fizzbuzz.selectional -e 100
 ```
 
-With `-d`, the execution state is displayed on standard error. Each press of the Enter key advances execution by one step.
+With `-d`, the execution state is displayed on standard error. Each press of the Enter key advances execution by one step. You can also specify a number of steps to skip.
 
 ```sh
 selectional examples/hello.selectional -d
@@ -283,8 +283,9 @@ To output the letters in descending order and terminate the program, replace the
 
 ## Awards
 
-[2026 Obfuscated Programming Language Design Contest](https://yhara.github.io/nandoku/)
+- [2026 Obfuscated Programming Language Design Contest](https://yhara.github.io/nandoku/)
 [5th place](https://github.com/yhara/nandoku#top-5) ("Most volatile")
+  -  [(Japanese) Blog article](https://blog.dnek.net/entry/2026/12/24/192633)
 
 ## Author
 
